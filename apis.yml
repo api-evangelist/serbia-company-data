@@ -1,3 +1,4 @@
+aid: serbia-company-data
 name: Serbia Company Data
 description: >-
   A single-purpose, pay-per-call REST API serving normalized Serbian company registry data and latest
@@ -32,7 +33,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 created: '2026-07-28'
 modified: '2026-08-14'
